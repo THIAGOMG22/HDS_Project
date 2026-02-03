@@ -1,0 +1,237 @@
+
+
+/* =====================
+   RESET BÁSICO
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0f172a; /* Azul bem escuro */
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+/* =====================
+   MENU / NAVBAR
+===================== */
+.menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.menu .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.menu ul li a:hover {
+    color: #38bdf8;
+}
+
+/* =====================
+   HERO / HEADER
+===================== */
+.hero {
+    min-height: 85vh;
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: 
+        linear-gradient(rgba(2,6,23,0.85), rgba(2,6,23,0.85)),
+        url("assets/hero1.png"); /* você troca depois */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #cbd5f5;
+}
+
+.hero .btn {
+    width: fit-content;
+    padding: 12px 28px;
+    background-color: #38bdf8;
+    color: #020617;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #0ea5e9;
+}
+
+/* =====================
+   SEÇÕES
+===================== */
+section {
+    padding: 80px 40px;
+}
+
+/* =====================
+   SOBRE
+===================== */
+.sobre {
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 80px;
+}
+
+.sobre h2 {
+    font-size: 2rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.sobre p {
+    margin-bottom: 15px;
+    color: #d1d5db;
+}
+
+/* =====================
+   SERVIÇOS
+===================== */
+.servicos {
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 80px;
+}
+
+.servicos h2 {
+    font-size: 2rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.servicos ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.servicos ul li {
+    background-color: #020617;
+    padding: 15px;
+    border-left: 4px solid #38bdf8;
+    border-radius: 4px;
+}
+
+/* =====================
+   CONTATO
+===================== */
+.contato {
+    max-width: 600px;
+    margin: auto;
+}
+
+.contato h2 {
+    font-size: 2rem;
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.contato p {
+    margin-bottom: 25px;
+}
+
+.contato form input,
+.contato form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: none;
+    background-color: #020617;
+    color: #e5e7eb;
+    outline: none;
+}
+
+.contato form input:focus,
+.contato form textarea:focus {
+    border: 1px solid #38bdf8;
+}
+
+.contato form button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background-color: #38bdf8;
+    border: none;
+    color: #020617;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.contato form button:hover {
+    background-color: #0ea5e9;
+}
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #020617;
+    border-top: 1px solid #1e293b;
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* =====================
+   RESPONSIVO
+===================== */
+@media (max-width: 768px) {
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 60px 20px;
+    }
+}
